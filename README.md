@@ -62,11 +62,11 @@ When I'm not writing code or designing systems, I build technical content for de
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [AI Agent Memory Explained in 60 Seconds | .NET  #dotnet #aiagents](https://www.youtube.com/shorts/vpGZMJRWDV4)
+- [Transient vs Scoped vs Singleton in .NET | DI Lifetimes in 60 Seconds #coding #programming](https://www.youtube.com/shorts/Cz1TUQNDJxE)
 - [What is AG-UI? | Connect AI Agents to Your Frontend](https://www.youtube.com/shorts/-UO5GF6-VMI)
 - [Human In The Loop Flow with Microsoft Agent Framework #dotnet #agent #aiagents](https://www.youtube.com/shorts/-aYBJdDXYFY)
 - [Human-in-the-Loop AI Agents in C# with AG-UI | Microsoft Agent Framework](https://www.youtube.com/watch?v=M18e_lv8yq0)
-- [Blazor AI Chat App in C#: Microsoft Agent Framework &lpar;.NET 10&rpar;](https://www.youtube.com/watch?v=mxwmF6m5bOo)
-- [AI Agent Memory in C#: Sessions with Microsoft Agent Framework &lpar;.NET 10&rpar;](https://www.youtube.com/watch?v=CoRMOos1bpg)
 <!-- YOUTUBE:END -->
 
 ---
