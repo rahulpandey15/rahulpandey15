@@ -62,11 +62,11 @@ When I'm not writing code or designing systems, I build technical content for de
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Change Tracker in Entity Framework Core  #dotnet #dotnetcore #efcore](https://www.youtube.com/shorts/1GxGqUys8jg)
 - [How Agents Communicate with Front End like React or Blazor #agents #aiagents](https://www.youtube.com/shorts/UiDIWomSx-w)
 - [Token Bucket Algorithm Explained | Rate Limiting Made Simple](https://www.youtube.com/shorts/CMvtkpoGI08)
 - [Token-Based Authentication in .NET Explained | JWT Step-by-Step](https://www.youtube.com/shorts/FLMbfGHF-cg)
 - [AI Agent Memory In Microsoft Agent Framework #aigents #microsoft #agenticai #dotnet](https://www.youtube.com/shorts/MvRYGMhyrR8)
-- [Transient vs Scoped vs Singleton in .NET | DI Lifetimes in 60 Seconds #coding #programming](https://www.youtube.com/shorts/Cz1TUQNDJxE)
 <!-- YOUTUBE:END -->
 
 ---
